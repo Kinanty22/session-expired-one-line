@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Your session expired. The 38 fields, the document you uploaded twice, "
-    "and the OTP that arrived one second too late are gone. "
-    "Log in and start over; the deadline has not moved."
+    "Your session expired, taking the 38 unsaved fields, the document you "
+    "uploaded twice, and the OTP that arrived one second late. "
+    "Log in and start over. The deadline did not expire."
 )
 
 
